@@ -58,7 +58,7 @@ Selecting furni and right clicking shows a context menu allowing you to perform 
 * **Show/Hide**: Shows or hides the selected furni client-side.
 * **Toggle**: Uses the selected furni to toggle their state.
 * **Rotate**: Rotates the selected furni to the specified direction.
-* **Move**: Allows you to moves the selected furni by clicking tiles in the room.
+* **Move**: Allows you to move the selected furni by clicking tiles in the room.
 * **Pick up/Eject**: Picks up or ejects the selected furni. You must be the owner of the group room to eject furni.
 
 ### Filter
