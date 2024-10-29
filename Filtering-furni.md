@@ -50,4 +50,4 @@ The area button next to the filter textbox allows you to select an area in the r
 
 ## Filter refresh
 
-The filter refresh button to the far right is only enabled when an area or expression filter is active. By default, the dynamic filter is refreshed automatically. However, you can turn this off by clicking the drop-down button and unchecking "Auto-refresh". The expression will only be evaluated when you change it, or a furni is placed or removed from the room. This can be helpful if many furni in the room are updating frequently.
+The filter refresh button to the far right is only enabled when an area or expression filter is active. By default, the dynamic filter is refreshed automatically. However, you can turn this off by clicking the drop-down button and unchecking "Auto-refresh". The expression will only be evaluated when you change it, a furni is placed or removed from the room, or when you explicitly click the refresh button. This can be helpful if many furni in the room are updating frequently.
