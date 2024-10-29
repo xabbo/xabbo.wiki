@@ -65,7 +65,7 @@ Selecting furni and right clicking shows a context menu allowing you to perform 
 
 The filter textbox allows you to filter furni by name. For example, entering `duck` will show furni containing `duck` in its name.
 
-For advanced filtering, see the [filtering furni](Filtering furni) page.
+For advanced filtering, see the [filtering furni](Filtering-furni) page.
 
 ## Grid
 
