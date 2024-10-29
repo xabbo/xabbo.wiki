@@ -1,1 +1,1 @@
-Welcome to the b7.Xabbo wiki!
+Welcome to the xabbo wiki!
