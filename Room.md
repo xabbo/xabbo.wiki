@@ -2,13 +2,15 @@ The room page shows the room information, users in the room, a log of visitors t
 
 # Info
 
+Shows general information about the room.
+
 ![Screenshot_2024-10-29_17 28 36](https://github.com/user-attachments/assets/903ca995-446f-4f30-a6a1-6c2fb3b04ea4)
 
 # Users
 
-![Screenshot_2024-10-29_17 37 34](https://github.com/user-attachments/assets/c6316749-9db2-42a8-b228-333f08b8d46e)
-
 Shows a list of users in the room.
+
+![Screenshot_2024-10-29_17 37 34](https://github.com/user-attachments/assets/c6316749-9db2-42a8-b228-333f08b8d46e)
 
 Selecting users and right-clicking shows a context menu allowing you to perform actions on users:
 
@@ -40,7 +42,7 @@ Shows a list of users banned from the room. You can select multiple users and un
 
 # Furni
 
-The furni tab shows furniture in the room and allows you to perform furni related actions.
+Shows furniture in the room and allows you to perform furni related actions.
 
 ## List
 
