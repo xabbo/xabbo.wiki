@@ -4,7 +4,7 @@ The filter textbox on the furni list and grid pages allow you to filter furni by
 
 ![Screenshot_2024-10-29_18 47 49](https://github.com/user-attachments/assets/5d6e7353-c2fe-47ce-b79b-0a842d3b3ff9)
 
-However, you can also provide an expression to filter furni based on its properties by entering `where:` followed by the expression.
+You can also provide an expression to filter furni based on its properties by entering `where:` followed by the expression.
 
 Here you can see that with `where: state = 1`, only the lamps that are turned on are shown in the list:
 
