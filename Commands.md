@@ -65,13 +65,15 @@ Any chat message sent to the server starting with `/` is blocked.
 
 ## Rooms
 
-`/goto <id>` enters the room with the specified ID.
+`/clear` clears the chat in client.
 
-`/exit` leaves the room.
+`/refresh` refreshes the room in client. This clears the chat and shows friends' names who are in the room in green.
 
 `/reload` re-enters the current room.
 
-`/trigger` triggers the room entry wired.
+`/exit` leaves the room.
+
+`/goto <id>` enters the room with the specified ID.
 
 ## Profile
 
